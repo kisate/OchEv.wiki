@@ -1,0 +1,1 @@
+![](images/screen_redactor.png)
